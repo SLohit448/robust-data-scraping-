@@ -1,0 +1,14 @@
+# API Keys and Environments
+.env
+.venv
+env/
+venv/
+
+# Output and Data
+reviews_output.csv
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
